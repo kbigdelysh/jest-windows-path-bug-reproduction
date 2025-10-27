@@ -99,8 +99,3 @@ This confirms the issue is with **Jest itself**, not with pnpm or any package ma
 The bug demonstrates that `--selectProjects` ignores file path arguments on Windows, requiring the use of `--testPathPattern` as a workaround.
 
 This is a **Jest core issue** that occurs regardless of the execution method (pnpm, npx, or direct node execution).
-
-## Related Links
-
-- Jest Issue: [To be filed]
-- Jest Version: 29.7.0
